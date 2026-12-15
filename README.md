@@ -10,10 +10,8 @@
 uv add /path/to/pla/feishu_kit
 
 # 或从 git 仓库的某个子目录
-uv add "git+ssh://git@host/pla.git#subdirectory=feishu_kit"
+uv add "git+ssh://git@github.com:wwf1227/feishu_kit.git"
 
-# 本仓库自用：已是 uv workspace 成员，[tool.uv.sources] 里声明为 workspace+editable，
-# 不需要再 uv add，改 feishu_kit/ 下的代码即刻生效
 ```
 
 需要 xlsx 导入能力时加附加依赖：`uv add "feishu-kit[xlsx]"`。
