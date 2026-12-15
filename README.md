@@ -10,7 +10,10 @@
 uv add /path/to/pla/feishu_kit
 
 # 或从 git 仓库的某个子目录
-uv add "git+ssh://git@github.com:wwf1227/feishu_kit.git"
+uv add "git+ssh://git@github.com/wwf1227/feishu_kit.git"
+
+# 指定分支 / 版本的形式：
+uv add "git+ssh://git@github.com/wwf1227/feishu_kit.git" --branch main
 
 ```
 
