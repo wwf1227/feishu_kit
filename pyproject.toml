@@ -1,0 +1,26 @@
+[project]
+name = "feishu-kit"
+version = "0.1.0"
+description = "飞书开放平台电子表格客户端：鉴权、读写、图片贴图"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["aiohttp>=3.9"]
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1.5"]
+
+[project.scripts]
+feishu-kit = "feishu_kit.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/feishu_kit"]
+
+# 这里刻意**不**放 [tool.pytest.ini_options]：pytest 一次会话只用一份 ini，
+# 本文件只要声明了这张表，pytest 从仓库根以 feishu_kit/tests/ 为参数时会选它当
+# configfile，仓库根那份 addopts 便不再生效；而 rootdir 落在仓库根时（裸 pytest、
+# 或参数里带上 feishu_kit/ 之外的路径）又轮不到本文件。两处都写就会「看调用形式
+# 决定防护是否生效」。集成测试的默认排除统一声明在仓库根 pyproject.toml。

@@ -1,0 +1,33 @@
+__pycache__/
+data/
+screenshots/
+browser_profile/
+browser_profile_bjh/
+browser_profile_wx/
+wx_probe_*
+debug_wx_*.html
+browser_profiles_async/
+*.png
+*.zip
+*.xlsx
+test.*
+
+# 授权私钥(绝密,严禁提交)
+private_key.pem
+
+# 凭据(绝密,严禁提交)
+.env
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+debug_api_capture.json
+# 探针落盘产物（脚本本身 debug_bjh_probe.py 要提交，别写成 debug_bjh_*）
+bjh_probe_*
+debug_bjh_*.html
+# 封面是本地固定资源，不进仓库（仓库至今不跟踪任何图片）
+cover.jpg
+
+token_cache.json
